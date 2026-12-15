@@ -1,0 +1,7 @@
+{
+  "input": "samplesheet_pilot_3v3.csv",
+  "outdir": "results_pilot",
+  "genome": "R64-1-1",
+  "pseudo_aligner": "salmon",
+  "skip_alignment": true
+}

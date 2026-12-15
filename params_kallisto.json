@@ -1,0 +1,7 @@
+{
+  "input": "samplesheet_6v6.csv",
+  "outdir": "results_6v6_kallisto",
+  "genome": "R64-1-1",
+  "pseudo_aligner": "kallisto",
+  "skip_alignment": true
+}
